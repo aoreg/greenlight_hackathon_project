@@ -4,6 +4,18 @@
 
 MongoDB hackathon project · Team of 4 · Built in 4 hours
 
+> **This is Alton Rego's copy of a team project.** The original repository is [tusharraju7/mongodb-hackathon](https://github.com/tusharraju7/mongodb-hackathon). The commit history is kept as-is, so teammates' commits stay credited to them.
+
+## My role
+
+I was one of four builders at the MongoDB "Agents in Context" hackathon in Toronto (November 14, 2026). For most of the day I worked alongside teammates on their machines, so much of what I worked on is committed under their names. What I owned:
+
+- **The demo scenario and data set.** I designed NorthPlay, a fictional Ontario sportsbook, and built everything the agent reasons over: 15 advertising rules paraphrased from Ontario-style standards, 15 past ad decisions with rationale, 2 strategy decks and a 49-message Slack history ([`northplay-demo-data/`](northplay-demo-data/)).
+- **The test of whether memory matters.** I planted Slack decisions that are newer and stricter than the decks, and kept the expected outcomes out of the repo so the agent could never read them. That is what makes the key demo work: turn memory off and a banned ad passes; turn it on and it's rejected.
+- **The demo ads**, including the 15-second hockey night video ad.
+- **The story:** the pitch deck and this README.
+
+
 Every ad a regulated business runs has to clear legal review. Today that means a lawyer reading each ad against the regulations, past decisions, the brand plan and whatever was agreed in Slack last week. Greenlight is an agent that does the first pass, shows its work, and hands the final call to the lawyer.
 
 ## What it does
@@ -51,9 +63,10 @@ Next.js · FastAPI · LangGraph / LangChain · Claude (verdict and fast models) 
 
 ## Status
 
-The backend is built and the `greenlight` database on Atlas is loaded with the NorthPlay data. The web app is in progress.
+Built in one day at the hackathon; not maintained since.
 
-Checked so far: 52 offline tests pass; 14 of the 15 past ads come back with their recorded decision when reviewed without the memory of that decision; the three demo ads come out as intended; and 38 of 39 live end-to-end checks passed on Atlas, with the one failure fixed and re-checked. Details, limits and how to run it are in [docs/BACKEND.md](docs/BACKEND.md).
+- **Backend:** built and verified live on MongoDB Atlas with the NorthPlay data. 52 offline tests pass; 14 of the 15 past ads come back with their recorded decision when reviewed without the memory of that decision; the three demo ads come out as intended; and 38 of 39 live end-to-end checks passed, with the one failure fixed and re-checked. Details in [docs/BACKEND.md](docs/BACKEND.md).
+- **Web app:** a React + TypeScript review interface with marketer and lawyer views. It runs as a standalone demo with simulated results; wiring it to the live backend was not finished during the event. See [frontend/README.md](frontend/README.md).
 
 ## Documents
 
@@ -72,8 +85,8 @@ Checked so far: 52 offline tests pass; 14 of the 15 past ads come back with thei
 
 ## Built during the hackathon
 
-Everything in this repository was written during the event. To be completed before submission:
+Everything in this repository was written during the event.
 
-- **What we built:** _list the features shown in the demo_
-- **Third-party libraries and services used:** _see Stack; confirm before submitting_
-- **Team:** _names_
+- **What we built:** an agent that reviews text, audio and image ads against regulations, past decisions, strategy decks and Slack; cites a source for every finding; drafts a compliant fix; and gates release behind a lawyer's approval, with every step written to an append-only ledger in MongoDB Atlas.
+- **Third-party libraries and services:** see Stack.
+- **Team:** Alton Rego, Tushar Raju ([tusharraju7](https://github.com/tusharraju7)), [rulangyuezhao-cmd](https://github.com/rulangyuezhao-cmd), and a fourth teammate
