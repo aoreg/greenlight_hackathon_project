@@ -4,6 +4,8 @@
 
 MongoDB hackathon project · Team of 4 · Built in 4 hours
 
+**[▶ Try the live demo](https://aoreg.github.io/greenlight_hackathon_project/)**: click **Sign in as User** (demo credentials are prefilled) to see the saved ad reviews. Demo mode only: results are pre-recorded, with no backend or API keys.
+
 > **This is Alton Rego's copy of a team project.** The original repository is [tusharraju7/mongodb-hackathon](https://github.com/tusharraju7/mongodb-hackathon). The commit history is kept as-is, so teammates' commits stay credited to them.
 
 ## My role
